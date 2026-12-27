@@ -1,88 +1,44 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My Portfolio</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" 
-    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
-    <link href="https://fonts.cdnfonts.com/css/public-pixel" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <!-- Scripts-->
-    <script src = "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="myscript.js"> </script>
-   
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Justin Mingoy</title>
+  <meta name="description" content="Projects by Justin Mingoy, with live demos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-  <body>
-    <div class="container-fluid">
-        <nav class="navbar">
-            <div class="container-fluid">
-                <a class="navbar-brand pixelNavName" href="index.html">.mingoy <br> <span class="pixelPos">web_dev</span></a>
-                <span class="navbar-text">
-                   <a href = "index.html"><span class = "pixelNav">.home</span> </a>
-                   <a href="about.html"><span class = "pixelNav">.about </span>  </a>
-                   <a href="portfolio.html"><span class = "currentNav">.portfolio </span>  </a>
-                   <a href = "contact.html"><span class = "pixelNav">.contact </span>  </a>
-                </span>
-            </div>
-        </nav>
-        <!--end navbar-->
-        <div class="container text-center landingPage">
-            <div class="row">
-                <div class = "sublandingHolder">
-                <div>
-                  <h1 class = "display-5 wordHolder">{"<span class="typewrite animation" data-period="1000" data-type='[".portfolio"]'>
-                      <span class="wrap"></span>
-                    </span>"}</h1> 
-                    
-                    <p class="container text-center pixelTitle aboutMeName">...compilation of projects that I have either created or been a part of.</h1>
-                </div>
-              </div>
-            </div>
-        </div>
-        <!--landing end-->
-        <div class ="row">
-            <div class ="bayaniBG">
-                    <div class="portfolioHeader">
-                    <h1 class="display-3 portfolioName ">Bayani</h1>
-                    <p class="pixelTitle aboutMeName">2018</p>
-                    </div>
-                    <iframe width="560" height="315" src="https://www.youtube.com/embed/crfG_SDWryU?si=jfO8kFK9tVWU1HSM" title="YouTube video player" 
-                    frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    <P class="aboutMeName pixel">Bayani (Educational, Puzzle, Action, Arcade) </P>
-                    <p class="pixel">A game about the Philippine National Heroes made as a thesis for STI Colleges OrCa, 2018</p>
-            </div>
-            <div class = "inventoryBG">
-                    <div class = "portfolioHeader ">
-                    <h1 class="display-3 portfolioName">Inventory Management System</h1>
-                    <p class="pixelTitle aboutMeName">2022</p>
-                    </div>
-                    <iframe width="560" height="315" src="https://www.youtube.com/embed/84MjNqjfCfQ?si=nZ7wCyXP4aqo1dpM" title="YouTube video player" 
-                    frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    <P class="aboutMeName pixel ">Inventory Management System</P>
-                    <p class="pixel">An Inventory Management System created for the Pasig City Hall as a capstone project for Pamantasan ng Lungsod ng Pasig.</p>
-            </div>
-            <div class ="constructionBG">
-                <div class = "portfolioHeader ">
-                    <h1 class="display-3 portfolioName">Construction Company Theme</h1>
-                    <p class="pixelTitle aboutMeName">2023</p>
-                </div>
-                <div class = "portfolioHolder">
-                    <P class="aboutMeName pixel ">Construction Company Theme</P>
-                    <p class="pixel">A website that we developed for a client on my previous company..</p>
-                </div>
-            </div>
-            <div class ="sneakerBG">
-                <div class = "portfolioHeader ">
-                    <h1 class="display-3 portfolioName">Sneaker Theme</h1>
-                    <p class="pixelTitle aboutMeName">2023</p>
-                </div>
-                <div class = "portfolioHolder">
-                    <P class="aboutMeName pixel ">Sneaker Theme</P>
-                    <p class="pixel">A website that we developed for a client on my previous company..</p>
-                </div>
-            </div>
-        </div>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html">Justin Mingoy</a>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <a href="contact.html">Contact</a>
     </div>
-  </body>
+  </div>
+</nav>
+
+<main>
+<section class="band"><div class="wrap">
+  <h1>Portfolio</h1>
+  <div class="role">Projects I have created or been a part of</div>
+  <article class="wk">
+    <img src="templateCreation.webp" width="1440" height="900" alt="The Template Creation editor, with page blocks on the left, a live site preview in the middle and banner settings on the right">
+    <div class="body">
+      <h2>Template Creation</h2>
+      <p>A visual page editor for designing online casino and sportsbook sites. Pick a template, style it live, import colors from Figma, and share or export the design.</p>
+      <div class="chips"><span>Vue 3</span><span>NestJS</span><span>Prisma</span><span>PostgreSQL</span></div>
+      <a class="btn p" href="https://doflamingoy.github.io/Template-Creation/">View live demo</a>
+    </div>
+  </article>
+</div></section>
+</main>
+
+<footer><div class="wrap">Justin Mingoy · Front-End Developer &amp; Forward Deployed Engineer</div></footer>
+</body>
 </html>
