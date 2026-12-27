@@ -59,7 +59,7 @@ nav .brand{font-family:"Space Grotesk",system-ui,sans-serif;font-size:20px;font-
 .step.now small{color:var(--pink)}
 
 /* Skills */
-.skills{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .sk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 .sk svg{width:44px;height:44px;margin-bottom:14px}
 .sk h3{font-size:19px;margin-bottom:6px}
@@ -83,7 +83,6 @@ nav .brand{font-family:"Space Grotesk",system-ui,sans-serif;font-size:20px;font-
 /* Short text columns */
 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .cols.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.cols.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .cols>div{border-left:3px solid var(--line);padding-left:16px}
 .cols h3{font-size:19px;margin-bottom:6px}
 .cols p{color:var(--soft);font-size:15px}
@@ -105,10 +104,10 @@ footer{background:var(--deep);color:#9cc0cc;padding:24px max(5vw,16px);font-size
 
 @media(max-width:900px){
   .hero .wrap,.contact .wrap,.wk{grid-template-columns:minmax(0,1fr)}
-  .steps,.steps.three,.skills,.cols,.cols.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps,.steps.three,.skills,.cols{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:640px){
-  .steps,.steps.three,.cols,.cols.two,.cols.three{grid-template-columns:minmax(0,1fr)}
+  .steps,.steps.three,.cols,.cols.two{grid-template-columns:minmax(0,1fr)}
   .navlinks{margin-left:-10px}
   .navlinks a{padding:10px}
 }
